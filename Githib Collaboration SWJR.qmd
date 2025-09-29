@@ -2,5 +2,6 @@
 title: "Githib Collaboration SWJR"
 format: html
 bibliography: resources/HW2collab.bib
+csl: resources/acta-physiologica.csl
 ---
 
